@@ -91,7 +91,7 @@ Date: 2021-01-16
 
 ***
 
-### [Princesses across from CAM](https://slowlooking.cogapp.com/?image=https://storiiies-images.cogapp.com/iiif/2/1611679723786IMG3434.ptif)Description: 
+### [Princesses across from CAM](https://slowlooking.cogapp.com/?image=https://storiiies-images.cogapp.com/iiif/2/1611679723786IMG3434.ptif) 
 
 Disney Princess mural painted across from Raleigh's Contemporary Art Museum that reads: "REMEMBER THE TRUTH."
 
@@ -135,7 +135,7 @@ Lastly, a Slow Looking experience of the [Barricades at the Capitol](https://slo
 
 ## Teaching Tolerance Guiding Questions:
 
-Following T[Teaching Tolerance’s Social Justice Standards](https://www.tolerance.org/frameworks/social-justice-standards), reflect on these questions after viewing and experiencing the Slow looking images.
+Following [Teaching Tolerance’s Social Justice Standards](https://www.tolerance.org/frameworks/social-justice-standards), reflect on these questions after viewing and experiencing the Slow looking images.
 > _Identity_: How is identity and culture explored and addressed in these murals and pieces of street art?
 > _Diversity_: What does diversity mean to you? How are diverse identities, perspectives, and identities represented in these images?
 > _Justice_: How do these images address, challenge, and confront unfairness, social inequities, systemic discrimination?
